@@ -2,7 +2,7 @@ Welcome to the _Coreboard_ ZB020 and _Baseboard_ wiki!
 
 This is a placeholder for information found or discovered for the Coreboard ZB010/ZB020 Zynq-7000 modules and its Baseboard schematics.
 
-The Coreboard ZB020 module implements the Xilinx xc7z020clg400-2 capable of operating up to 766.0 MHz. The module has 2x Micron MT41K256M16_RE-125 for a total of 1GByte DDR3 RAM.
+The Coreboard ZB020 module implements the Xilinx xc7z020clg400-2 capable of operating up to 766.0 MHz. The module has 2x Micron MT41K256M16HA-125:E for a total of 1GByte DDR3 RAM.
 
 ### Core Module Supplies
 The Coreboard module power is supplied from its expansion header J1 pins VCC_5V0. This voltage is attached to the TPS62140 buck regulators only. Although labelled as VCC_5V0, this component is capable of accepting up to 17V maximum. However, the Coreboard operational voltage maximum is limited by the input capacitors C1, C2, C3 & C4 rating, which is probably 16V, so the _**safe limit**_ would be around 12V.  
